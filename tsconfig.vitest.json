@@ -1,0 +1,24 @@
+{
+    "extends": "./tsconfig.app.json",
+    "compilerOptions": {
+        "types": ["vitest/globals", "@testing-library/jest-dom", "node"],
+
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["src/*"],
+            "@components/*": ["src/components/*"],
+            "@features/*": ["src/features/*"],
+            "@hooks/*": ["src/hooks/*"],
+            "@pages/*": ["src/pages/*"],
+            "@styles/*": ["src/styles/*"],
+            "@config/*": ["src/config/*"]
+        }
+    },
+    "include": [
+        "src",
+        "tests",
+        "vitest.setup.ts",
+        "vite.config.ts",
+        "vitest.config.ts"
+    ]
+}

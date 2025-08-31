@@ -1,0 +1,9 @@
+@use "../../styles/mixins";
+
+.list {
+    width: 100%;
+
+    @include mixins.up(md) {
+        max-width: var(--bp-md);
+    }
+}

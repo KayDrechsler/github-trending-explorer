@@ -1,0 +1,55 @@
+@use "../styles/mixins";
+
+.card {
+    width: 100%;
+    margin-bottom: var(--space-6);
+    padding: var(--space-6);
+    background: var(--bg);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow);
+}
+
+.headline {
+    margin-block-start: 0;
+    overflow: hidden;
+}
+
+.ellipsis {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.infometa {
+    display: flex;
+    gap: var(--space-6);
+    margin-bottom: var(--space-4);
+}
+
+.stargazer {
+    text-align: center;
+}
+
+.star {
+    @include mixins.down(md) {
+        display: block;
+    }
+}
+
+.infometa-label {
+    @include mixins.down(md) {
+        display: block;
+    }
+}
+
+.infometa-language,
+.infometa-owner {
+    overflow: hidden;
+
+    @include mixins.up(md) {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: var(--space-1);
+    }
+}

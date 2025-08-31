@@ -1,0 +1,17 @@
+@use "../styles/mixins";
+
+.metanavigation {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+
+    @include mixins.down(md) {
+        flex-direction: column;
+    }
+
+    @include mixins.up(md) {
+        max-width: var(--bp-md);
+    }
+}

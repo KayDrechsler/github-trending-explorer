@@ -1,0 +1,37 @@
+@use "sass:map";
+
+$breakpoints: (
+    xs: 360px,
+    sm: 480px,
+    md: 768px,
+    lg: 1024px,
+    xl: 1280px,
+);
+
+$radius: (
+    sm: 6px,
+    md: 10px,
+    lg: 14px,
+    xl: 20px,
+);
+$space: (
+    0: 0,
+    1: 0.25rem,
+    2: 0.5rem,
+    3: 0.75rem,
+    4: 1rem,
+    5: 1.25rem,
+    6: 1.5rem,
+    8: 2rem,
+);
+
+/* Helper functions for nicer syntax */
+@function radius($k) {
+    @return map.get($radius, $k);
+}
+@function space($k) {
+    @return map.get($space, $k);
+}
+@function bp($k) {
+    @return map.get($breakpoints, $k);
+}

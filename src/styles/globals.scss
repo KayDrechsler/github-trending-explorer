@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    height: 100%;
+    font-family: var(--font-sans);
+    color: var(--text);
+    background: var(--bg);
+}
+
+a {
+    color: var(--brand);
+    text-decoration: none;
+
+    &:hover,
+    &:focus,
+    &:active {
+        text-decoration: underline;
+    }
+}
+
+footer {
+    border-top: 1px solid var(--border);
+}
+
+button {
+    font: inherit;
+    background: var(--brand);
+    border: 1px solid var(--control-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-2) var(--space-6);
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+}
+
+input,
+select {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--control-border);
+    border-radius: var(--radius-md);
+    padding: 0.4rem 0.5rem;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+dt,
+dd {
+    margin-left: 0;
+}
+
+::placeholder {
+    color: var(--muted);
+}
+
+.sr-only:not(:focus):not(:active) {
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    position: static;
+    background: #000;
+    color: #fff;
+    padding: 0.4rem 0.6rem;
+}

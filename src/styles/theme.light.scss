@@ -1,0 +1,46 @@
+@use "./scales";
+
+:root {
+    /* Typography/Layout */
+    --font-sans:
+        system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+
+    /* Breakpoints */
+    --bp-xs: #{scales.bp(xs)};
+    --bp-sm: #{scales.bp(sm)};
+    --bp-md: #{scales.bp(md)};
+    --bp-lg: #{scales.bp(lg)};
+    --bp-xl: #{scales.bp(xl)};
+
+    /* Radii */
+    --radius-sm: #{scales.radius(sm)};
+    --radius-md: #{scales.radius(md)};
+    --radius-lg: #{scales.radius(lg)};
+    --radius-xl: #{scales.radius(xl)};
+
+    /* Spacing */
+    --space-0: #{scales.space(0)};
+    --space-1: #{scales.space(1)};
+    --space-2: #{scales.space(2)};
+    --space-3: #{scales.space(3)};
+    --space-4: #{scales.space(4)};
+    --space-5: #{scales.space(5)};
+    --space-6: #{scales.space(6)};
+    --space-8: #{scales.space(8)};
+
+    /* Light colors */
+    --bg: #ffffff;
+    --surface: #faede5;
+    --surface-alt: #f0c4ab;
+    --text: #181818;
+    --muted: rgb(174 167 166 / 1);
+    --brand: #ca3733;
+    --brand-contrast: #ffffff;
+    --label: #cdc9fb;
+    --border: #e5e5e5;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.06);
+
+    --control-bg: #fafafa;
+    --control-border: #ddd;
+    --control-bg-active: #ffe9a8;
+}
