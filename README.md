@@ -2,6 +2,10 @@
 
 A small React + Vite + TypeScript app that lists trending GitHub repositories, with pagination, language filtering, and a simple local starred list. Built with accessibility in mind. Tests use Vitest and Testing Library.
 
+## License
+This project is provided **for evaluation purposes only** as part of a coding challenge submission.
+It is not licensed for redistribution or commercial use.
+
 ## Tech stack
 - React 18 + Vite
 - TypeScript
